@@ -1,0 +1,170 @@
+/* =========================================
+   HONOR Store — Responsive Breakpoints
+   ========================================= */
+
+/* Large Tablets & Small Laptops (<= 1180px) */
+@media (max-width: 1180px) {
+  .header-search-input {
+    width: 150px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .highlights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablets & Mobile Navigation Drawer (<= 992px) */
+@media (max-width: 992px) {
+  .mobile-menu-btn {
+    display: flex;
+  }
+
+  .main-nav {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+    padding: 14px 20px;
+    flex-wrap: wrap;
+    gap: 8px;
+    z-index: 150;
+    box-shadow: var(--shadow-md);
+    display: none;
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .hero-slide {
+    grid-template-columns: 1fr;
+    padding: 36px 52px 68px;
+    text-align: center;
+  }
+
+  .hero-subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-price-line,
+  .hero-cta-row {
+    justify-content: center;
+  }
+
+  .device-artwork {
+    max-width: 320px;
+    height: 210px;
+  }
+
+  .quickview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Large Phones (<= 768px) */
+@media (max-width: 768px) {
+  .header-search-wrap {
+    display: none;
+  }
+
+  .action-icon-btn .btn-text {
+    display: none;
+  }
+
+  .action-icon-btn {
+    padding: 0 10px;
+  }
+
+  .catalog-header {
+    align-items: stretch;
+  }
+
+  .catalog-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .catalog-search-input,
+  .sort-select {
+    width: 100%;
+  }
+
+  .view-mode-switch {
+    align-self: flex-start;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-controls-bar {
+    padding: 0 20px;
+  }
+}
+
+/* Small Phones (<= 520px) */
+@media (max-width: 520px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .hero-slide {
+    padding: 26px 18px 66px;
+  }
+
+  .hero-arrow {
+    width: 34px;
+    height: 34px;
+    font-size: 1.3rem;
+  }
+
+  .hero-arrow.prev {
+    left: 8px;
+  }
+
+  .hero-arrow.next {
+    right: 8px;
+  }
+
+  .highlights-grid,
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .products-carousel-wrap {
+    padding: 4px 36px;
+  }
+
+  .products-carousel-track .product-card {
+    min-width: 265px;
+    max-width: 265px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .side-drawer {
+    max-width: 100%;
+  }
+}

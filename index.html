@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HONOR Store — Smartfonlar, Buklanuvchi qurilmalar, Noutbuklar va Ekotizim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="HONOR Store Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="22" height="22" fill="none">
+            <path d="M5 6V22M14 6V22M5 14H14M18 6H23L19.5 14L23 22H18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">HONOR</span>
+        <span class="brand-sub">STORE</span>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Menyuni ochish" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Asosiy navigatsiya">
+        <a href="#catalog" class="nav-link active" data-category="All">Barchasi</a>
+        <a href="#catalog" class="nav-link" data-category="Smartphones">Smartphones</a>
+        <a href="#catalog" class="nav-link" data-category="Foldables">Foldables</a>
+        <a href="#catalog" class="nav-link" data-category="Laptops">Laptops</a>
+        <a href="#catalog" class="nav-link" data-category="Tablets">Tablets</a>
+        <a href="#catalog" class="nav-link" data-category="Wearables">Wearables</a>
+        <a href="#catalog" class="nav-link" data-category="Audio">Audio</a>
+        <a href="#catalog" class="nav-link" data-category="Accessories">Accessories</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-search-wrap">
+          <input
+            type="search"
+            id="headerSearchInput"
+            class="header-search-input"
+            placeholder="HONOR qurilma qidirish..."
+            aria-label="HONOR qurilma qidirish"
+          />
+          <button type="button" id="headerSearchClear" class="icon-clear-btn" aria-label="Qidiruvni tozalash" hidden>&times;</button>
+        </div>
+
+        <button type="button" id="wishlistBtn" class="action-icon-btn" aria-label="Saralanganlar">
+          <span class="btn-icon">♡</span>
+          <span class="btn-text">Saralangan</span>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <button type="button" id="cartBtn" class="action-icon-btn primary-pill" aria-label="Savat">
+          <span class="btn-icon">🛒</span>
+          <span class="btn-text">Savat</span>
+          <span class="badge-count" id="cartCount">0</span>
+        </button>
+
+        <button type="button" id="accountBtn" class="action-icon-btn" aria-label="Akkaunt">
+          <span class="btn-icon">👤</span>
+          <span class="btn-text" id="accountBtnLabel">Kirish</span>
+        </button>
+
+        <button type="button" id="themeToggleBtn" class="theme-toggle-btn" aria-label="Mavzuni o'zgartirish" title="Dark / Light mavzu">
+          <span id="themeIcon">☀️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Carousel -->
+  <section class="hero-section" aria-label="Asosiy bannerlar">
+    <div class="container">
+      <div class="hero-slider" id="heroSlider">
+        <div class="hero-track" id="heroTrack"></div>
+
+        <button type="button" class="hero-arrow prev" id="heroPrevBtn" aria-label="Oldingi banner">&#8249;</button>
+        <button type="button" class="hero-arrow next" id="heroNextBtn" aria-label="Keyingi banner">&#8250;</button>
+
+        <div class="hero-controls-bar">
+          <div class="hero-dots" id="heroDots" role="tablist" aria-label="Banner slaydlari"></div>
+          <button type="button" class="hero-autoplay-btn" id="heroAutoplayBtn" aria-pressed="true">
+            <span id="autoplayIcon">❚❚</span>
+            <span id="autoplayLabel">Avto: Yoqilgan</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlight Strip -->
+  <section class="highlights-strip">
+    <div class="container highlights-grid">
+      <div class="highlight-card">
+        <span class="highlight-badge">AI FLAGSHIP</span>
+        <strong>HONOR Magic Series</strong>
+        <p>Ultra yupqa buklanuvchi ekranlar va AI kamera tizimi.</p>
+      </div>
+      <div class="highlight-card">
+        <span class="highlight-badge">MULTI-SCREEN</span>
+        <strong>HONOR Connect</strong>
+        <p>Smartfon, noutbuk va planshet o‘rtasida tezkor almashinuv.</p>
+      </div>
+      <div class="highlight-card">
+        <span class="highlight-badge">EYE COMFORT</span>
+        <strong>PWM Dimming</strong>
+        <p>Ko‘zni asrovchi yuqori chastotali yorqinlik boshqaruvi.</p>
+      </div>
+      <div class="highlight-card">
+        <span class="highlight-badge">WARRANTY</span>
+        <strong>Rasmiy Kafolat</strong>
+        <p>Barcha qurilmalarga servis markazi va tezkor yetkazib berish.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <main class="catalog-section" id="catalog">
+    <div class="container">
+      <div class="catalog-header">
+        <div>
+          <span class="section-kicker">HONOR RASMIY KATALOG</span>
+          <h2 class="section-title" id="catalogHeading">Barcha mahsulotlar</h2>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="catalog-search-box">
+            <input
+              type="search"
+              id="catalogSearchInput"
+              class="catalog-search-input"
+              placeholder="Model, protsessor yoki xususiyat bo‘yicha izlash..."
+              aria-label="Katalog ichidan qidirish"
+            />
+          </div>
+
+          <label class="sort-control">
+            <span class="sr-only">Saralash</span>
+            <select id="sortSelect" class="sort-select" aria-label="Mahsulotlarni saralash">
+              <option value="featured">Tavsiya etilgan</option>
+              <option value="price-asc">Narx: Arzonidan qimmatiga</option>
+              <option value="price-desc">Narx: Qimmatidan arzoniga</option>
+              <option value="rating-desc">Reyting bo‘yicha (Eng yuqori)</option>
+              <option value="name-asc">Nomi bo‘yicha (A–Z)</option>
+            </select>
+          </label>
+
+          <div class="view-mode-switch" role="group" aria-label="Ko'rinish rejimi">
+            <button type="button" class="view-mode-btn active" id="gridViewBtn" data-view="grid">Grid</button>
+            <button type="button" class="view-mode-btn" id="carouselViewBtn" data-view="carousel">Carousel</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Chips -->
+      <div class="category-chips" id="categoryChips" role="tablist" aria-label="Kategoriyalar"></div>
+
+      <!-- Results Meta -->
+      <div class="results-meta">
+        <p id="resultsCountText">Mahsulotlar yuklanmoqda...</p>
+        <button type="button" id="resetFiltersBtn" class="text-link-btn" hidden>Filtrlarni tozalash</button>
+      </div>
+
+      <!-- Grid View -->
+      <div class="products-grid" id="productsGrid"></div>
+
+      <!-- Carousel View -->
+      <div class="products-carousel-wrap" id="productsCarouselWrap" hidden>
+        <button type="button" class="carousel-nav-btn prev" id="catalogPrevBtn" aria-label="Oldingi mahsulotlar">&#8249;</button>
+        <div class="products-carousel-track" id="productsCarouselTrack"></div>
+        <button type="button" class="carousel-nav-btn next" id="catalogNextBtn" aria-label="Keyingi mahsulotlar">&#8250;</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#top" class="brand-logo footer-logo">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 28 28" width="20" height="20" fill="none">
+              <path d="M5 6V22M14 6V22M5 14H14M18 6H23L19.5 14L23 22H18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">HONOR</span>
+          <span class="brand-sub">STORE</span>
+        </a>
+        <p class="footer-desc">
+          HONOR uslubidagi interaktiv onlayn do‘kon prototipi. Mahsulotlarni solishtiring, savatga qo‘shing va buyurtmalarni sinov rejimida rasmiylashtiring.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Mahsulotlar</h4>
+        <ul>
+          <li><a href="#catalog" data-category="Smartphones">Smartphones</a></li>
+          <li><a href="#catalog" data-category="Foldables">Foldables</a></li>
+          <li><a href="#catalog" data-category="Laptops">Laptops</a></li>
+          <li><a href="#catalog" data-category="Tablets">Tablets</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ekotizim</h4>
+        <ul>
+          <li><a href="#catalog" data-category="Wearables">Wearables</a></li>
+          <li><a href="#catalog" data-category="Audio">Audio</a></li>
+          <li><a href="#catalog" data-category="Accessories">Accessories</a></li>
+          <li><a href="#catalog" data-category="All">Barcha qurilmalar</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Xizmatlar</h4>
+        <ul>
+          <li><button type="button" class="footer-link-btn" id="footerOpenCart">Savatni ko‘rish</button></li>
+          <li><button type="button" class="footer-link-btn" id="footerOpenWishlist">Saralanganlar</button></li>
+          <li><button type="button" class="footer-link-btn" id="footerOpenAccount">Demo Akkaunt</button></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> HONOR Store Demo. Barcha huquqlar himoyalangan.</p>
+      <p class="footer-note">Ma’lumotlar brauzer <code>localStorage</code> xotirasida saqlanadi.</p>
+    </div>
+  </footer>
+
+  <!-- Backdrop -->
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <!-- Quick View / Specifications Modal -->
+  <div class="modal-dialog quickview-modal" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" hidden>
+    <div class="modal-header">
+      <div>
+        <span class="modal-kicker" id="qvCategory">CATEGORY</span>
+        <h3 id="qvTitle">Mahsulot nomi</h3>
+      </div>
+      <button type="button" class="close-btn" data-close-modal="quickViewModal" aria-label="Yopish">&times;</button>
+    </div>
+    <div class="modal-body quickview-body" id="qvBody"></div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <aside class="side-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle" hidden>
+    <div class="drawer-header">
+      <h3 id="cartDrawerTitle">Savat (<span id="drawerCartCount">0</span>)</h3>
+      <button type="button" class="close-btn" data-close-modal="cartDrawer" aria-label="Yopish">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer"></div>
+    <div class="drawer-footer" id="cartDrawerFooter">
+      <div class="summary-row">
+        <span>Jami summa:</span>
+        <strong id="cartSubtotal">$0.00</strong>
+      </div>
+      <div class="drawer-actions">
+        <button type="button" class="btn btn-ghost" id="clearCartBtn">Savatni tozalash</button>
+        <button type="button" class="btn btn-primary" id="openCheckoutBtn">Rasmiylashtirish</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Wishlist Drawer -->
+  <aside class="side-drawer" id="wishlistDrawer" role="dialog" aria-modal="true" aria-labelledby="wishlistDrawerTitle" hidden>
+    <div class="drawer-header">
+      <h3 id="wishlistDrawerTitle">Saralanganlar (<span id="drawerWishlistCount">0</span>)</h3>
+      <button type="button" class="close-btn" data-close-modal="wishlistDrawer" aria-label="Yopish">&times;</button>
+    </div>
+    <div class="drawer-body" id="wishlistItemsContainer"></div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal-dialog checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" hidden>
+    <div class="modal-header">
+      <h3 id="checkoutTitle">Buyurtmani rasmiylashtirish</h3>
+      <button type="button" class="close-btn" data-close-modal="checkoutModal" aria-label="Yopish">&times;</button>
+    </div>
+    <form class="modal-body" id="checkoutForm">
+      <div class="checkout-items-preview" id="checkoutItemsPreview"></div>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="checkoutName">Ism va familiya *</label>
+          <input type="text" id="checkoutName" required placeholder="Azizbek Karimov" />
+        </div>
+        <div class="form-group">
+          <label for="checkoutPhone">Telefon raqam *</label>
+          <input type="tel" id="checkoutPhone" required placeholder="+998 90 123 45 67" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="checkoutAddress">Yetkazib berish manzili *</label>
+        <input type="text" id="checkoutAddress" required placeholder="Toshkent sh., Amir Temur shoh ko‘chasi, 15-uy" />
+      </div>
+
+      <div class="form-group">
+        <label for="checkoutPayment">To‘lov usuli</label>
+        <select id="checkoutPayment">
+          <option value="Karta orqali (Demo)">Karta orqali (Uzcard / Humo / Visa)</option>
+          <option value="Naqd pul (Kuryer orqali)">Naqd pul (Yetkazib berilganda)</option>
+          <option value="Muddatli to'lov (Demo)">Muddatli to‘lov (0% · 6 oy)</option>
+        </select>
+      </div>
+
+      <div class="summary-row total-highlight">
+        <span>To‘lov summasi:</span>
+        <strong id="checkoutTotalAmount">$0.00</strong>
+      </div>
+
+      <div class="modal-footer-actions">
+        <button type="button" class="btn btn-ghost" data-close-modal="checkoutModal">Bekor qilish</button>
+        <button type="submit" class="btn btn-primary">Buyurtmani tasdiqlash</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Account Modal -->
+  <div class="modal-dialog account-modal" id="accountModal" role="dialog" aria-modal="true" aria-labelledby="accountTitle" hidden>
+    <div class="modal-header">
+      <h3 id="accountTitle">HONOR Demo Akkaunt</h3>
+      <button type="button" class="close-btn" data-close-modal="accountModal" aria-label="Yopish">&times;</button>
+    </div>
+    <div class="modal-body" id="accountModalBody"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
